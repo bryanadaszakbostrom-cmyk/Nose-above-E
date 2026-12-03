@@ -1,4 +1,5 @@
-﻿using System.Net.Security;
+﻿using System.Linq.Expressions;
+using System.Net.Security;
 using System.Reflection.Metadata;
 
 // Uppg.1
@@ -90,5 +91,14 @@ using System.Reflection.Metadata;
 //             loop++;
 //         }
 //     }
-
 // }
+
+// uppg. 9
+
+while (true)
+{
+    Console.WriteLine("Skriv in en integer.");
+    string loop = Console.ReadLine();
+    
+
+}
