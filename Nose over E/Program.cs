@@ -70,25 +70,25 @@ using System.Reflection.Metadata;
 // }
 
 // Uppg.8
-int loop = 0;
-int total;
-while(loop < 5)
-{
-    System.Console.WriteLine("Skriv ett tal");
-    string num = Console.ReadLine()!;
+// int loop = 0;
+// int total;
+// while(loop < 5)
+// {
+//     System.Console.WriteLine("Skriv ett tal");
+//     string num = Console.ReadLine()!;
 
-    int.TryParse(num, out total);
-    {
-        if(total >= 6)
-        {
-            Console.WriteLine("Högre än 5!!");
-            loop++;
-        }
-        else if (total <= 5)
-        {
-            Console.WriteLine("Lägre än 5..");
-            loop++;
-        }
-    }
+//     int.TryParse(num, out total);
+//     {
+//         if(total >= 6)
+//         {
+//             Console.WriteLine("Högre än 5!!");
+//             loop++;
+//         }
+//         else if (total <= 5)
+//         {
+//             Console.WriteLine("Lägre än 5..");
+//             loop++;
+//         }
+//     }
 
-}
+// }
