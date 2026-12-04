@@ -1,4 +1,5 @@
-﻿using System.Linq.Expressions;
+﻿using System.IO.Pipelines;
+using System.Linq.Expressions;
 using System.Net.Security;
 using System.Reflection.Metadata;
 
@@ -95,10 +96,19 @@ using System.Reflection.Metadata;
 
 // uppg. 9
 
-while (true)
-{
-    Console.WriteLine("Skriv in en integer.");
-    string loop = Console.ReadLine();
-    
-
-}
+// while (true)
+// {
+//     Console.WriteLine("Skriv in en integer.");
+//     string loop = Console.ReadLine()!;
+//     int value;
+//     if (int.TryParse(loop, out value))
+//     {
+//         Console.WriteLine("Välkommen in");
+//         Console.ReadLine();
+//         break;
+//     }
+//     else
+//     {
+//         Console.WriteLine("Detta var inte en integer eller kunde inte koverteras!!");
+//     }
+// }
