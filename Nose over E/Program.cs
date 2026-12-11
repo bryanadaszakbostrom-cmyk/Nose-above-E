@@ -95,7 +95,6 @@ using System.Reflection.Metadata;
 // }
 
 // uppg. 9
-
 // while (true)
 // {
 //     Console.WriteLine("Skriv in en integer.");
@@ -110,5 +109,31 @@ using System.Reflection.Metadata;
 //     else
 //     {
 //         Console.WriteLine("Detta var inte en integer eller kunde inte koverteras!!");
+//     }
+// }
+
+// Uppg. 10
+// Console.WriteLine("Välkommen till den strålhetta gissa siffran spelet!");
+// Console.WriteLine("Skriv gärna in en siffra! :o  (1-10)");
+
+// int secret = new Random(). Next(0,11);
+// int guess = 5;
+// while (guess != secret)
+// {
+//     int.TryParse(Console.ReadLine(), out guess);
+//     if (guess == secret)
+//     {
+//         Console.WriteLine("Korrekt!");
+//         Console.WriteLine("Klicka ENTR att avsluta.");
+//         Console.ReadLine();
+//         break;
+//     }
+//     else if (secret < guess)
+//     {
+//         Console.WriteLine("Mindre");
+//     }
+//     else if (secret > guess)
+//     {
+//         Console.WriteLine("Större");
 //     }
 // }
